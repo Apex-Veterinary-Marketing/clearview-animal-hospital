@@ -1,6 +1,6 @@
 ---
 image: "../../assets/team/sarai.jpg"
-name: "Sarai"
+name: "Sarai B."
 position: "Receptionist"
-imageAltText: "Portrait of Sarai"
+imageAltText: "Portrait of Sarai B."
 ---

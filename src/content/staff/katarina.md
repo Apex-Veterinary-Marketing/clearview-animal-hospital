@@ -1,6 +1,6 @@
 ---
 image: "../../assets/team/katarina.jpg"
-name: "Katarina"
+name: "Katarina O."
 position: "Veterinary Assistant"
-imageAltText: "Portrait of Katarina"
+imageAltText: "Portrait of Katarina O."
 ---

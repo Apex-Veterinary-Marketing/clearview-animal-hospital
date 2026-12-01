@@ -1,6 +1,6 @@
 ---
 image: "../../assets/team/elly-green.jpg"
-name: "Elly Green"
+name: "Elly G."
 position: "Veterinary Assistant"
-imageAltText: "Portrait of Elly Green"
+imageAltText: "Portrait of Elly G."
 ---

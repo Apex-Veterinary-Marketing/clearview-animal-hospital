@@ -1,6 +1,6 @@
 ---
 image: "../../assets/team/sommer.jpg"
-name: "Sommer"
+name: "Sommer U."
 position: "Veterinary Assistant"
-imageAltText: "Portrait of Sommer"
+imageAltText: "Portrait of Sommer U."
 ---

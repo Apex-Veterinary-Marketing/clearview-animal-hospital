@@ -15,7 +15,7 @@ import { phoneHref } from "../../lib/utils/phone";
 import { homeCopy } from "../../data/home-copy";
 import { type Lang, routes } from "../../data/i18n";
 import avatarGeneric from "../../assets/avatar-generic.png";
-import heroImg from "../../assets/home/hero-german-shepherd.jpg";
+import heroImg from "../../assets/home/hero-video-still.jpg";
 import aboutImg from "../../assets/home/about-lab-and-cat.jpg";
 import aboutImg2 from "../../assets/home/about-small-dog.jpg";
 import teamImg from "../../assets/home/clearview-team.jpg";
@@ -64,8 +64,10 @@ const bookHref = site.bookingUrl || "/contact-us";
 
 <section class="hero">
   <Image class="hero__bg" src={heroImg} alt={c.heroImageAlt} widths={[640, 960, 1280, 1920]} sizes="100vw" loading="eager" fetchpriority="high" />
-  {/* Hero video (client, 2026-11-18) plays over the photo; the photo stays as
-      the still for loading and for reduced-motion visitors (video removed). */}
+  {/* Hero video (client, 2026-11-18) plays over its own first frame, so the
+      page loads on the same picture the video starts on (client asked to drop
+      the German shepherd that flashed on refresh, 2026-12-01). The still stays
+      for reduced-motion visitors (video removed). */}
   <video class="hero__bg hero__video" src="/video/hero.mp4" autoplay muted loop playsinline preload="auto" aria-hidden="true" data-hero-video></video>
   <div class="hero__inner">
     <div class="hero__copy">
@@ -370,7 +372,7 @@ const bookHref = site.bookingUrl || "/contact-us";
 
   /* --- Hero: full-bleed photo, navy scrim on the text side, bottom fades into the bar --- */
   .hero { position: relative; overflow: hidden; display: flex; align-items: center; min-block-size: min(84vh, 46rem); padding-block: calc(var(--header-height) + 4rem) 5rem; margin-block-end: -1px; color: var(--white); }
-  .hero :global(.hero__bg) { position: absolute; inset: 0; inline-size: 100%; block-size: 100%; object-fit: cover; object-position: 70% 30%; }
+  .hero :global(.hero__bg) { position: absolute; inset: 0; inline-size: 100%; block-size: 100%; object-fit: cover; object-position: 50% 50%; }
   .hero .hero__video.hero__bg { object-position: 50% 50%; opacity: 0; transition: opacity var(--motion-duration-slow) var(--motion-ease); }
   .hero .hero__video.is-playing { opacity: 1; }
   .hero::after { content: ""; position: absolute; inset: 0; background:
@@ -520,7 +522,7 @@ const bookHref = site.bookingUrl || "/contact-us";
   @media (max-width: 900px) {
     .sec { padding-block: 4.5rem; }
     .hero { min-block-size: 0; align-items: flex-end; padding-block: calc(var(--header-height) + 290px) 2.6rem; background: linear-gradient(180deg, var(--main-dark) 0%, var(--main-dark) 50%, var(--main) 100%); }
-    .hero :global(.hero__bg) { inset-block-start: var(--header-height); block-size: 400px; object-position: 64% 40%; }
+    .hero :global(.hero__bg) { inset-block-start: var(--header-height); block-size: 400px; object-position: 50% 50%; }
     .hero::after { inset-block: var(--header-height) auto; block-size: 402px; background: linear-gradient(0deg, var(--main-dark) 0%, var(--hero-scrim-mid) 22%, var(--dark-transparent) 55%); }
     .hero__seal { inset-block: calc(var(--header-height) + 1.2rem) auto; inset-inline-end: 16px; inline-size: 92px; block-size: 92px; }
     .hero__seal { inline-size: 124px; block-size: 124px; padding: 0.9rem; font-size: 0.74rem; }

@@ -1,6 +1,6 @@
 ---
 image: "../../assets/team/sara-dorsett.jpg"
-name: "Sara Dorsett"
-position: "Lead Veterinary Assistant"
-imageAltText: "Portrait of Sara Dorsett"
+name: "Sara D."
+position: "Lead Veterinary Technician"
+imageAltText: "Portrait of Sara D."
 ---

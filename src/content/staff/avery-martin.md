@@ -1,6 +1,6 @@
 ---
 image: "../../assets/team/avery-martin.jpg"
-name: "Avery Martin"
+name: "Avery M."
 position: "Certified Veterinary Technician"
-imageAltText: "Portrait of Avery Martin"
+imageAltText: "Portrait of Avery M."
 ---
