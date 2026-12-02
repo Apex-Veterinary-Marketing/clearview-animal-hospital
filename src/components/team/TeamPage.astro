@@ -18,7 +18,7 @@ const es = lang === "es";
 
 const doctors = await getAllDoctors();
 // The old site's staff-page order.
-const ORDER = ["sara-dorsett", "avery-martin", "deanna-j", "elly-green", "katarina", "victoria", "sarai", "liz", "sommer", "jon-agramonte"];
+const ORDER = ["sara-dorsett", "avery-martin", "deanna-j", "elly-green", "katarina", "victoria", "sommer", "sarai", "liz", "jon-agramonte"];
 const pos = (id: string) => (ORDER.includes(id) ? ORDER.indexOf(id) : ORDER.length);
 const staff = (await getAllStaff()).sort((a, b) => pos(a.id) - pos(b.id));
 
