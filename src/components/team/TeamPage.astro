@@ -1,8 +1,8 @@
 ---
 // Meet the Team — Clearview V3b (2026-11-17), shared by /meet-the-team and
 // /es/staff/ (the old site's URLs). Team photo + "About Our Team", the
-// doctor (monogram until her headshot arrives, like the homepage), the three
-// practice blurbs, then everyone on the team in the old site's order.
+// doctor (monogram until her headshot arrives, like the homepage), the two
+// practice blurbs + core values bar, then everyone on the team in the old site's order.
 import { Image } from "astro:assets";
 import PageHeaderBanner from "../PageHeaderBanner.astro";
 import CtaBand from "../CtaBand.astro";
@@ -54,7 +54,14 @@ const c = es
       blurbs: [
         { heading: "Nuestra Misión", body: "Brindar una atención veterinaria cuidadosa y excepcional, construir relaciones duraderas con nuestros clientes y nuestra comunidad, y desarrollar un equipo cuyos miembros se sientan valorados, asuman responsabilidad y crezcan como líderes." },
         { heading: "Nuestro Propósito", body: "Construir una práctica veterinaria que invierte en las mujeres que la hacen posible, para crecer más fuertes juntas, brindar una atención excepcional a nuestra comunidad y prosperar haciendo un trabajo que importa." },
-        { heading: "Usted Es Parte de la Familia", body: "Para nosotros, la familia es lo más importante: nuestros clientes y sus mascotas son parte de la familia Clearview. Nos divertimos como equipo mientras brindamos la mejor atención posible a nuestros pacientes." },
+      ],
+      // Pastel 4wq5nl74 #28: core values bar under the two blurbs.
+      valuesTitle: "Nuestros Valores",
+      values: [
+        { title: "Compromiso", text: "Asumir responsabilidad, aportar su voz y participar activamente en la atención que brindamos." },
+        { title: "Conexión", text: "Construir relaciones significativas entre nosotros, con nuestros clientes y con nuestra comunidad." },
+        { title: "Crecimiento", text: "Invertir en mentoría, educación y desarrollo de liderazgo." },
+        { title: "Atención de Excelencia", text: "Practicar una medicina cuidadosa, dar seguimiento y ayudar a las mascotas cuando nos necesitan." },
       ],
       staffTitle: "Conozca al",
       staffAccent: "equipo",
@@ -76,7 +83,14 @@ const c = es
       blurbs: [
         { heading: "Our Mission", body: "To deliver thoughtful, exceptional veterinary care, build lasting relationships with our clients and community, and develop a team whose members feel valued, take ownership, and grow as leaders." },
         { heading: "Our Purpose", body: "To build a veterinary practice that invests in the women who make it possible, so that we grow stronger together, deliver exceptional care to our community, and thrive while doing work that matters." },
-        { heading: "You're Part of Our Family", body: "We emphasize the importance of family as a practice: our clients and their pets are part of the Clearview family. We have fun as a team while providing the best possible care for our patients." },
+      ],
+      // Pastel 4wq5nl74 #28: core values bar under the two blurbs (client's wording).
+      valuesTitle: "Our Core Values",
+      values: [
+        { title: "Engagement", text: "Take ownership, contribute your voice, and actively participate in the care we provide." },
+        { title: "Connection", text: "Build meaningful relationships with one another, our clients, and our community." },
+        { title: "Growth", text: "Invest in mentorship, education, and leadership development." },
+        { title: "Elevated Care", text: "Practice thoughtful medicine, follow through, and help pets when they need us." },
       ],
       staffTitle: "Meet the",
       staffAccent: "Crew",
@@ -130,6 +144,17 @@ const c = es
         </li>
       ))}
     </ol>
+    <div class="tm-values" data-reveal>
+      <h3 class="tm-values__title">{c.valuesTitle}</h3>
+      <ul class="tm-values__list">
+        {c.values.map((v) => (
+          <li class="tm-value">
+            <b class="tm-value__title">{v.title}</b>
+            <span class="tm-value__text">{v.text}</span>
+          </li>
+        ))}
+      </ul>
+    </div>
   </div>
 </section>
 
@@ -174,11 +199,20 @@ const c = es
   .tm-mono { font-family: var(--font-accent); font-size: 4.5rem; color: var(--main); opacity: 0.35; line-height: 1; }
   .tm-mono--sm { font-size: 2.6rem; }
 
-  .tm-blurbs { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--space-lg); }
+  .tm-blurbs { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, 1fr); gap: var(--space-lg); }
   .tm-blurb { background: var(--white); border: 1px solid var(--light-grey); border-radius: var(--radius-xl); padding: 2rem; }
   .tm-blurb__n { font-family: var(--font-accent); font-style: italic; font-size: 1.6rem; color: var(--cta); }
   .tm-blurb h3 { margin: var(--space-xs) 0 var(--space-sm); color: var(--main); }
   .tm-blurb p { margin: 0; color: var(--text); }
+
+  /* Core values: navy bar like the homepage quick-links bar. */
+  .tm-values { margin-block-start: var(--space-xl); background: var(--main); border-radius: var(--radius-xl); padding: 2rem 0 0.5rem; color: var(--white); }
+  .tm-values__title { margin: 0 1.75rem 0.5rem; font-family: var(--font-accent); font-style: italic; font-weight: 400; font-size: 1.35rem; color: var(--accent-soft); }
+  .tm-values__list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); }
+  .tm-value { display: flex; flex-direction: column; gap: 0.35rem; padding: 1rem 1.75rem 1.75rem; }
+  .tm-value + .tm-value { border-inline-start: 1px solid var(--hairline-on-dark); }
+  .tm-value__title { font-size: 1.15rem; color: var(--white); }
+  .tm-value__text { font-size: 0.95rem; color: var(--on-dark-muted); }
 
   .tm-staff { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(11rem, 1fr)); gap: var(--space-lg); }
   .tm-person { display: flex; flex-direction: column; align-items: center; text-align: center; }
@@ -191,5 +225,12 @@ const c = es
     .tm-sec { padding-block: 3.5rem; }
     .tm-intro, .tm-blurbs { grid-template-columns: 1fr; gap: 2rem; }
     .tm-doctor { grid-template-columns: 160px 1fr; gap: var(--space-lg); }
+    .tm-values__list { grid-template-columns: 1fr 1fr; }
+    .tm-value:nth-child(odd) { border-inline-start: 0; }
+    .tm-value:nth-child(n + 3) { border-block-start: 1px solid var(--hairline-on-dark); }
+  }
+  @media (max-width: 560px) {
+    .tm-values__list { grid-template-columns: 1fr; }
+    .tm-value + .tm-value { border-inline-start: 0; border-block-start: 1px solid var(--hairline-on-dark); }
   }
 </style>
