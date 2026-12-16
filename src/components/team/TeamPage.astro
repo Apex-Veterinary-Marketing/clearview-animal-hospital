@@ -118,12 +118,13 @@ const c = es
         {doctors.map((d) => (
           <li class="tm-doctor" data-reveal>
             <div class="tm-doctor__arch">
-              {isGeneric(d.data.mainImage) ? <span class="tm-mono" aria-hidden="true">{initials(d.data.name)}</span> : d.data.mainImage && <Image src={d.data.mainImage} alt={d.data.imageAltText || d.data.name} widths={[320, 480]} sizes="280px" />}
+              {isGeneric(d.data.mainImage) ? <span class="tm-mono" aria-hidden="true">{initials(d.data.name)}</span> : d.data.mainImage && <Image src={d.data.mainImage} alt={d.data.imageAltText || d.data.name} widths={[320, 480]} sizes="(max-width: 900px) 90vw, 420px" />}
             </div>
-            <div>
+            <div class="tm-doctor__body">
               <h3 class="tm-doctor__name">{es ? d.data.name.replace(/^Dr\./, "Dra.") : d.data.name}</h3>
               <p class="tm-role">{role("Veterinarian")}</p>
               {isGeneric(d.data.mainImage) && <p class="tm-soon">{c.soon}</p>}
+              {d.data.bioShort && <div class="tm-doctor__bio" set:html={d.data.bioShort} />}
               <a class="btn btn--line" href={`/doctors/${d.id}`}>{c.bio}</a>
             </div>
           </li>
@@ -167,7 +168,7 @@ const c = es
         {staff.map((s) => (
           <li class="tm-person" data-reveal>
             <div class="tm-person__pic">
-              {isGeneric(s.data.image) ? <span class="tm-mono tm-mono--sm" aria-hidden="true">{initials(s.data.name)}</span> : s.data.image && <Image src={s.data.image} alt={s.data.imageAltText || s.data.name} widths={[240, 360]} sizes="180px" />}
+              {isGeneric(s.data.image) ? <span class="tm-mono tm-mono--sm" aria-hidden="true">{initials(s.data.name)}</span> : s.data.image && <Image src={s.data.image} alt={s.data.imageAltText || s.data.name} widths={[320, 480]} sizes="(max-width: 560px) 45vw, 240px" />}
             </div>
             <b class="tm-person__name">{s.data.name}</b>
             {s.data.position && <span class="tm-role tm-role--sm">{role(s.data.position)}</span>}
@@ -190,11 +191,15 @@ const c = es
   .tm-intro :global(.tm-intro__img) { inline-size: 100%; block-size: auto; border-radius: var(--radius-xl); }
   .tm-intro__text { font-size: 1.08rem; margin: 0; }
 
-  .tm-doctors { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 30rem), 1fr)); gap: var(--space-xl); }
-  .tm-doctor { display: grid; grid-template-columns: 220px 1fr; gap: var(--space-xl); align-items: center; }
+  /* One doctor: the card spans the full width (photo + short bio), bigger
+     than the staff cards below. */
+  .tm-doctors { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--space-xl); }
+  .tm-doctor { display: grid; grid-template-columns: minmax(0, 24rem) 1fr; gap: 3.5rem; align-items: center; background: var(--white); border: 1px solid var(--light-grey); border-radius: var(--radius-xl); padding: 2.5rem; }
+  .tm-doctor__bio { margin-block-end: var(--space-lg); font-size: 1.08rem; }
+  .tm-doctor__bio :global(p) { margin: 0 0 var(--space-sm); }
   .tm-doctor__arch { aspect-ratio: 4 / 5; border-radius: var(--radius-pill) var(--radius-pill) var(--radius-xl) var(--radius-xl); overflow: hidden; background: linear-gradient(160deg, var(--surface-sky) 0%, var(--surface-sky-edge) 100%); border: 8px solid var(--white); display: grid; place-items: center; box-shadow: var(--shadow-dropdown); }
   .tm-doctor__arch :global(img) { inline-size: 100%; block-size: 100%; object-fit: cover; }
-  .tm-doctor__name { margin: 0; font-size: 1.9rem; letter-spacing: var(--letter-spacing-tight); }
+  .tm-doctor__name { margin: 0; font-size: 2.4rem; letter-spacing: var(--letter-spacing-tight); }
   .tm-role { margin: var(--space-2xs) 0 var(--space-md); font-family: var(--font-accent); font-style: italic; font-size: 1.35rem; color: var(--cta); }
   .tm-soon { margin: 0 0 var(--space-md); font-size: var(--font-size-sm); color: var(--text-muted); }
   .tm-mono { font-family: var(--font-accent); font-size: 4.5rem; color: var(--main); opacity: 0.35; line-height: 1; }
@@ -215,20 +220,28 @@ const c = es
   .tm-value__title { font-size: 1.15rem; color: var(--white); }
   .tm-value__text { font-size: 0.95rem; color: var(--on-dark-muted); }
 
-  .tm-staff { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(11rem, 1fr)); gap: var(--space-lg); }
-  .tm-person { display: flex; flex-direction: column; align-items: center; text-align: center; }
-  .tm-person__pic { inline-size: 9rem; aspect-ratio: 1; border-radius: 50%; overflow: hidden; background: linear-gradient(160deg, var(--white) 0%, var(--surface-sky) 100%); border: 6px solid var(--white); box-shadow: var(--shadow-card); display: grid; place-items: center; margin-block-end: var(--space-md); }
+  /* Staff: 4 per row, card per person (smaller than the doctor card). */
+  .tm-staff { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: var(--space-lg); --cols: 4; }
+  .tm-staff > .tm-person { flex: 0 0 calc((100% - (var(--cols) - 1) * var(--space-lg)) / var(--cols)); }
+  .tm-person { display: flex; flex-direction: column; align-items: center; text-align: center; background: var(--white); border: 1px solid var(--light-grey); border-radius: var(--radius-xl); padding: 2rem 1.25rem 1.75rem; }
+  .tm-person__pic { inline-size: min(13rem, 100%); aspect-ratio: 1; border-radius: 50%; overflow: hidden; background: linear-gradient(160deg, var(--white) 0%, var(--surface-sky) 100%); border: 6px solid var(--white); box-shadow: var(--shadow-card); display: grid; place-items: center; margin-block-end: var(--space-md); }
   .tm-person__pic :global(img) { inline-size: 100%; block-size: 100%; object-fit: cover; }
-  .tm-person__name { color: var(--main); font-size: 1.1rem; }
+  .tm-person__name { color: var(--main); font-size: 1.25rem; }
   .tm-role--sm { margin: var(--space-2xs) 0 0; font-size: 1.1rem; }
 
   @media (max-width: 900px) {
     .tm-sec { padding-block: 3.5rem; }
     .tm-intro, .tm-blurbs { grid-template-columns: 1fr; gap: 2rem; }
-    .tm-doctor { grid-template-columns: 160px 1fr; gap: var(--space-lg); }
+    .tm-doctor { grid-template-columns: 1fr; gap: var(--space-lg); padding: 1.5rem; }
+    .tm-doctor__arch { max-inline-size: 22rem; inline-size: 100%; margin-inline: auto; }
+    .tm-staff { --cols: 3; }
     .tm-values__list { grid-template-columns: 1fr 1fr; }
     .tm-value:nth-child(odd) { border-inline-start: 0; }
     .tm-value:nth-child(n + 3) { border-block-start: 1px solid var(--hairline-on-dark); }
+  }
+  @media (max-width: 700px) {
+    .tm-staff { --cols: 2; }
+    .tm-person { padding: 1.25rem 0.75rem; }
   }
   @media (max-width: 560px) {
     .tm-values__list { grid-template-columns: 1fr; }
