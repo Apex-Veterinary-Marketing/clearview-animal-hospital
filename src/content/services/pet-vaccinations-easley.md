@@ -1,7 +1,8 @@
 ---
 name: "Vaccinations"
 customName: "Vaccinations"
-pageHeaderImage: "../../assets/services/pet-vaccinations-easley-1.jpg"
+pageHeaderImage: "../../assets/photoshoot/care/preparing-vaccines.jpg"
+pageHeaderPosition: "50% 12%"
 serviceCategory: ["wellness"]
 featured: false
 showOnSidebarMenu: true

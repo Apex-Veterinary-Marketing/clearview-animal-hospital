@@ -1,7 +1,7 @@
 ---
 name: "Farmacia Veterinaria"
 enSlug: "pharmacy"
-pageHeaderImage: "../../assets/services/pharmacy-1.jpg"
+pageHeaderImage: "../../assets/photoshoot/care/front-desk-phone.jpg"
 featuredText: "Medicamentos disponibles en nuestra clínica, entrega a domicilio a través de nuestra farmacia en línea y resurtidos fáciles."
 metaTitle: "Farmacia Veterinaria - Clearview Animal Hospital"
 metaDescription: "Obtenga la receta de su mascota directamente de Clearview si está en stock o utilice nuestra farmacia en línea para la entrega a domicilio de medicamentos o dietas con receta."

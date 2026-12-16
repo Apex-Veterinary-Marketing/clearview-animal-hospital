@@ -1,7 +1,7 @@
 ---
 name: "Nutricion para tu Mascota"
 enSlug: "nutrition"
-pageHeaderImage: "../../assets/services/nutrition-1.jpg"
+pageHeaderImage: "../../assets/photoshoot/hospital/lobby-pet-food-and-counter.jpg"
 featuredText: "Recomendaciones de alimentación personalizadas para cada etapa de vida, desde cachorros hasta mascotas mayores."
 metaTitle: "Nutricion para tu Mascota - Clearview Animal Hospital"
 metaDescription: "Ya sea que se trate de problemas con el peso de tu mascota, problemas digestivos, salud cardíaca o problemas urinarios, estamos equipados para ofrecer recomendaciones de comidas personalizadas."

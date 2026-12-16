@@ -1,7 +1,8 @@
 ---
 name: "Comprehensive Physical Exams"
 customName: "Physical Exams"
-pageHeaderImage: "../../assets/services/comprehensive-physical-exams-easley-1.jpg"
+pageHeaderImage: "../../assets/photoshoot/care/exam-black-cat-pink-scrubs.jpg"
+pageHeaderPosition: "50% 15%"
 serviceCategory: ["wellness"]
 featured: false
 showOnSidebarMenu: true

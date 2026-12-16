@@ -1,7 +1,8 @@
 ---
 name: "Dermatology"
 customName: "Dermatology"
-pageHeaderImage: "../../assets/services/pet-dermatology-easley-1.jpg"
+pageHeaderImage: "../../assets/photoshoot/care/white-dog-exam-owner-chat.jpg"
+pageHeaderPosition: "50% 15%"
 serviceCategory: ["specialty"]
 featured: false
 showOnSidebarMenu: true

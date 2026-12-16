@@ -1,7 +1,7 @@
 ---
 name: "Cirugía de Esterilización y Castración"
 enSlug: "spay-neuter"
-pageHeaderImage: "../../assets/services/spay-neuter-1.jpg"
+pageHeaderImage: "../../assets/photoshoot/hospital/treatment-area-tables.jpg"
 featuredText: "Cirugía de esterilización y castración para perros y gatos, con apoyo en cada paso, desde el examen hasta la recuperación."
 metaTitle: "Clearview Animal Hospital - Esterilización y Castración"
 metaDescription: "Proteja la salud de su mascota con esterilización y castración en Easley. Clearview Animal Hospital ofrece cirugía segura y citas el mismo día. Llame hoy."

@@ -99,11 +99,11 @@ const esHref = lang === "es" ? here : altHref;
             <span>{t.about}</span> <span class="header__caret" aria-hidden="true"></span>
           </button>
           {/* Fixed slot (Meet the Team, gallery, How'd We Do?). Clearview's
-              launch sheet puts "Virtual Tour" in the gallery's place; it is
-              hidden until the client's photos/video arrive (2026-11-17) —
-              add `<li><a href="/virtual-tour">` here then. */}
+              launch sheet puts "Virtual Tour" in the gallery's place; shown
+              since the December 2026 photoshoot arrived. */}
           <ul class="header__dropdown-menu">
             <li><a href={r.team}>{t.meetTeam}</a></li>
+            <li><a href="/virtual-tour">{t.virtualTour}</a></li>
             <li><button type="button" class="header__dropdown-link-button" data-modal-target="reputation-widget">{t.howdWeDo}</button></li>
           </ul>
         </li>

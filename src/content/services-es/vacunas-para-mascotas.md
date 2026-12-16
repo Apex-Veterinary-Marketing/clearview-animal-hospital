@@ -1,7 +1,7 @@
 ---
 name: "Vacunas"
 enSlug: "pet-vaccinations-easley"
-pageHeaderImage: "../../assets/services/pet-vaccinations-easley-1.jpg"
+pageHeaderImage: "../../assets/photoshoot/care/preparing-vaccines.jpg"
 metaTitle: "Clearview Animal Hospital - Vacunas"
 metaDescription: "Proteja a su mascota con vacunas en Easley. Clearview Animal Hospital ofrece planes de vacunación a la medida, citas el mismo día y atención compasiva."
 contentBlocks:

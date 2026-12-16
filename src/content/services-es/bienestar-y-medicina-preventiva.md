@@ -1,7 +1,7 @@
 ---
 name: "Bienestar y Medicina preventiva"
 enSlug: "wellness"
-pageHeaderImage: "../../assets/services/wellness-1.jpg"
+pageHeaderImage: "../../assets/photoshoot/care/exam-black-cat-team-of-three.jpg"
 featuredText: "Exámenes anuales, análisis de sangre, pruebas de heces y del gusano del corazón, y vacunas según el estilo de vida de su mascota."
 metaTitle: "Bienestar y Medicina preventiva - Clearview Animal Hospital"
 metaDescription: "Nuestros programas de bienestar personalizados están diseñados para abordar las necesidades individuales de sus mascotas, teniendo en cuenta factores como la especie, la edad y la raza"

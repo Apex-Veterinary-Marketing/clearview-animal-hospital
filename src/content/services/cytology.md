@@ -1,7 +1,8 @@
 ---
 name: "Cytology"
 customName: "Cytology"
-pageHeaderImage: "../../assets/services/cytology-1.jpg"
+pageHeaderImage: "../../assets/photoshoot/care/lab-microscope-tech.jpg"
+pageHeaderPosition: "50% 5%"
 serviceCategory: ["diagnostics"]
 featured: false
 showOnSidebarMenu: true

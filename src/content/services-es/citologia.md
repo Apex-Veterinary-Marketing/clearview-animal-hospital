@@ -1,7 +1,7 @@
 ---
 name: "Citología"
 enSlug: "cytology"
-pageHeaderImage: "../../assets/services/cytology-1.jpg"
+pageHeaderImage: "../../assets/photoshoot/care/lab-microscope-tech.jpg"
 featuredText: "Tomamos células de bultos, piel y oídos para examinarlas bajo el microscopio y encontrar respuestas más rápido."
 metaTitle: "Citología - Clearview Animal Hospital"
 metaDescription: "Citología para mascotas en Easley, SC. Clearview Animal Hospital toma células de bultos, piel y oídos para examinarlas bajo el microscopio y darle respuestas."

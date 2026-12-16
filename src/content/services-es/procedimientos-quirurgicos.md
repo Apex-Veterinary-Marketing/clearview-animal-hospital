@@ -1,7 +1,7 @@
 ---
 name: "Procedimientos quirúrgicos"
 enSlug: "surgical"
-pageHeaderImage: "../../assets/services/surgical-1.jpg"
+pageHeaderImage: "../../assets/photoshoot/hospital/surgery-anesthesia-station.jpg"
 featuredText: "Esterilización y castración, biopsias, extirpación de tumores y cirugía general, con comunicación clara en cada paso."
 metaTitle: "Procedimientos quirúrgicos - Clearview Animal Hospital"
 metaDescription: "Nuestros servicios abarcan una variedad de procedimientos quirúrgicos, que incluyen cirugía de control natal en hembras (OSH) y castración, biopsias, extirpación de tumores, cirugías generales, procedimientos de emergencia e incluso acceso a un cirujano ortopédico itinerante."

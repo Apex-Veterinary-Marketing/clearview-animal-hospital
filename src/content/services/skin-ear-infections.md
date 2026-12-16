@@ -1,8 +1,8 @@
 ---
 name: "Skin & Ear Infections"
 customName: "Skin & Ear Infections"
-pageHeaderImage: "../../assets/services/skin-ear-infections-1.jpg"
-pageHeaderPosition: "50% 55%"
+pageHeaderImage: "../../assets/photoshoot/care/white-dog-exam-lift.jpg"
+pageHeaderPosition: "50% 15%"
 serviceCategory: ["diagnostics"]
 featured: false
 showOnSidebarMenu: true

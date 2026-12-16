@@ -1,7 +1,7 @@
 ---
 name: "Colocación de Microchip"
 enSlug: "microchip"
-pageHeaderImage: "../../assets/services/microchip-1.jpg"
+pageHeaderImage: "../../assets/photoshoot/care/cat-exam-microchip-check.jpg"
 featuredText: "Una identificación permanente del tamaño de un grano de arroz que ayuda a que su mascota perdida vuelva a casa."
 metaTitle: "Colocación de Microchip - Clearview Animal Hospital"
 metaDescription: "Un método permanente de identificación, implantado debajo de la piel entre las escapulas de su mascota, generalmente del tamaño de un grano de arroz."

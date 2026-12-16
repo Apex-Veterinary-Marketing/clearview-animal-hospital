@@ -1,7 +1,7 @@
 ---
 name: "Exámenes Físicos Completos"
 enSlug: "comprehensive-physical-exams-easley"
-pageHeaderImage: "../../assets/services/comprehensive-physical-exams-easley-1.jpg"
+pageHeaderImage: "../../assets/photoshoot/care/exam-black-cat-pink-scrubs.jpg"
 metaTitle: "Clearview Animal Hospital - Exámenes Físicos"
 metaDescription: "Agende un examen físico completo en Clearview Animal Hospital en Easley. Detección temprana, cuidado preventivo y citas el mismo día para su mascota."
 contentBlocks:

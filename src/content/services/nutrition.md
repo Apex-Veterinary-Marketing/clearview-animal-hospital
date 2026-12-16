@@ -1,7 +1,8 @@
 ---
 name: "Pet Nutrition"
 customName: "Pet Nutrition"
-pageHeaderImage: "../../assets/services/nutrition-1.jpg"
+pageHeaderImage: "../../assets/photoshoot/hospital/lobby-pet-food-and-counter.jpg"
+pageHeaderPosition: "50% 45%"
 serviceCategory: ["wellness"]
 featured: false
 showOnSidebarMenu: true

@@ -1,7 +1,7 @@
 ---
 name: "Análisis de Sangre"
 enSlug: "bloodwork"
-pageHeaderImage: "../../assets/services/bloodwork-1.jpg"
+pageHeaderImage: "../../assets/photoshoot/care/lab-bloodwork-samples.jpg"
 featuredText: "Análisis de sangre en nuestro laboratorio interno para detectar enfermedades, preparar la anestesia y encontrar respuestas."
 metaTitle: "Análisis de Sangre - Clearview Animal Hospital"
 metaDescription: "Análisis de sangre para mascotas en Easley, SC. Clearview Animal Hospital usa su laboratorio interno para detectar enfermedades y preparar la anestesia."
