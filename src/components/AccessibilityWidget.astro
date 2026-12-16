@@ -24,7 +24,9 @@ const accountId = site.userwayAccountId || AGENCY_USERWAY_ACCOUNT_ID;
 ---
 
 <script type="text/javascript" is:inline define:vars={{ accountId }}>
-  var _userway_config = {
+  // window.: define:vars wraps this script in a function, so a plain `var`
+  // never became global and UserWay fell back to its default blue button.
+  window._userway_config = {
     position: "1",
     size: "small",
     mobile: true,
