@@ -1,22 +1,92 @@
 ---
-// Virtual Tour (launch sheet: About menu). Hidden — noindex, out of the menus
-// and sitemap — until the client sends hospital photos or a tour video
-// (decision 2026-11-17). When it arrives: add the content below, drop
-// `noindex`, and add the link to the About dropdown in Header.astro.
+// Virtual Tour (launch sheet: About menu). Hospital photos from the
+// December 2026 photoshoot (HubSpot ticket 52481151905). Masonry columns keep
+// each photo's own shape, so nothing is cropped.
+import { Image } from "astro:assets";
 import BaseLayout from "../layouts/BaseLayout.astro";
 import PageHeaderBanner from "../components/PageHeaderBanner.astro";
 import CtaBand from "../components/CtaBand.astro";
+import bannerImg from "../assets/photoshoot/hospital/exterior-front-entrance.jpg";
+import extBuilding from "../assets/photoshoot/hospital/exterior-building-and-sign.jpg";
+import extSign from "../assets/photoshoot/hospital/exterior-sign-wall.jpg";
+import extCorner from "../assets/photoshoot/hospital/exterior-corner-sign.jpg";
+import lobbyCounter from "../assets/photoshoot/hospital/lobby-reception-counter.jpg";
+import lobbyFood from "../assets/photoshoot/hospital/lobby-pet-food-and-counter.jpg";
+import lobbyEntry from "../assets/photoshoot/hospital/lobby-entry-and-scale.jpg";
+import frontDesk from "../assets/photoshoot/care/front-desk-phone.jpg";
+import clinicCat from "../assets/photoshoot/hospital/clinic-cat-in-hallway.jpg";
+import examBench from "../assets/photoshoot/hospital/exam-room-bench.jpg";
+import examWorkstation from "../assets/photoshoot/hospital/exam-room-workstation.jpg";
+import examTable from "../assets/photoshoot/hospital/exam-room-table.jpg";
+import treatWorkstation from "../assets/photoshoot/hospital/treatment-workstation.jpg";
+import treatTables from "../assets/photoshoot/hospital/treatment-area-tables.jpg";
+import labAnalyzers from "../assets/photoshoot/care/lab-in-house-analyzers.jpg";
+import surgeryStation from "../assets/photoshoot/hospital/surgery-anesthesia-station.jpg";
+import surgerySuite from "../assets/photoshoot/hospital/surgery-suite.jpg";
+import surgeryLights from "../assets/photoshoot/hospital/surgery-suite-lights.jpg";
+
+const rooms = [
+  {
+    title: "Outside our hospital",
+    photos: [
+      { src: extBuilding, alt: "Clearview Animal Hospital building with its sign and holiday wreaths on a sunny day" },
+      { src: extCorner, alt: "Clearview Animal Hospital sign on the corner of the building" },
+      { src: extSign, alt: "The Clearview Animal Hospital dog and cat logo on the front wall" },
+    ],
+  },
+  {
+    title: "Lobby and front desk",
+    photos: [
+      { src: lobbyCounter, alt: "Front desk and waiting area at Clearview Animal Hospital" },
+      { src: lobbyEntry, alt: "Lobby corner with pet scale, brochures and a window" },
+      { src: frontDesk, alt: "A Clearview team member answering the phone at the front desk" },
+      { src: lobbyFood, alt: "Front counter with shelves of prescription pet food" },
+      { src: clinicCat, alt: "A fluffy gray cat sitting in the hospital hallway" },
+    ],
+  },
+  {
+    title: "Exam rooms",
+    photos: [
+      { src: examBench, alt: "Exam room with a bench for pet parents and a fold-down exam table" },
+      { src: examWorkstation, alt: "Exam room counter, sink and computer workstation" },
+      { src: examTable, alt: "Exam room with a padded exam table and wall-mounted computer" },
+    ],
+  },
+  {
+    title: "Treatment, lab and surgery",
+    photos: [
+      { src: treatTables, alt: "Treatment area with stainless steel tables and IV supplies" },
+      { src: labAnalyzers, alt: "A Clearview team member running samples on the in-house lab analyzers" },
+      { src: treatWorkstation, alt: "Treatment area workstation with computer and supplies" },
+      { src: surgerySuite, alt: "Surgery suite with surgical table, overhead light and anesthesia machine" },
+      { src: surgeryStation, alt: "Anesthesia station and patient monitor in the surgery area" },
+      { src: surgeryLights, alt: "Surgery suite overhead lighting and monitoring equipment" },
+    ],
+  },
+];
 ---
 
-<BaseLayout title="Virtual Tour" noindex breadcrumb="Virtual Tour" description="Take a virtual tour of Clearview Animal Hospital in Easley, SC.">
-  <PageHeaderBanner heading="Virtual Tour" eyebrow="Inside Clearview" lede="A look inside our hospital in Easley." />
-  <section class="vt">
-    <p>Our virtual tour is coming soon.</p>
-  </section>
+<BaseLayout title="Virtual Tour" breadcrumb="Virtual Tour" description="Take a virtual tour of Clearview Animal Hospital in Easley, SC.">
+  <PageHeaderBanner heading="Virtual Tour" eyebrow="Inside Clearview" lede="A look inside our hospital in Easley." image={bannerImg} imageAlt="Front entrance of Clearview Animal Hospital in Easley, SC" imagePosition="50% 60%" />
+  <div class="vt">
+    {rooms.map((room) => (
+      <section class="vt__room">
+        <h2 class="vt__title">{room.title}</h2>
+        <ul class="vt__grid">
+          {room.photos.map((p) => (
+            <li><Image src={p.src} alt={p.alt} widths={[480, 720, 960]} sizes="(max-width: 600px) 100vw, (max-width: 1000px) 50vw, 400px" /></li>
+          ))}
+        </ul>
+      </section>
+    ))}
+  </div>
   <CtaBand heading="Come see us" accent="in person" text="Book online in minutes or give us a call, we’re happy to help." />
 </BaseLayout>
 
 <style>
-  .vt { inline-size: min(44rem, 100% - 2.5rem); margin-inline: auto; margin-block: 4.5rem 5rem; background: var(--white); border: 1px solid var(--light-grey); border-radius: var(--radius-xl); padding: 2.5rem; text-align: center; }
-  .vt p { margin: 0; }
+  .vt { inline-size: min(var(--container-max), 100% - 2.5rem); margin-inline: auto; margin-block: 4.5rem 5rem; display: grid; gap: 4rem; }
+  .vt__title { margin: 0 0 var(--space-lg); }
+  .vt__grid { list-style: none; margin: 0; padding: 0; columns: 3 18rem; column-gap: 1rem; }
+  .vt__grid li { break-inside: avoid; margin-block-end: 1rem; }
+  .vt__grid :global(img) { display: block; inline-size: 100%; block-size: auto; border-radius: var(--radius-md); }
 </style>

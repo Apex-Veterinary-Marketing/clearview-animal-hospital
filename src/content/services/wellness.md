@@ -1,8 +1,8 @@
 ---
 name: "Wellness and Preventative Care"
 customName: "Wellness and Preventative Care"
-pageHeaderImage: "../../assets/services/wellness-1.jpg"
-pageHeaderPosition: "50% 20%"
+pageHeaderImage: "../../assets/photoshoot/care/exam-black-cat-team-of-three.jpg"
+pageHeaderPosition: "50% 8%"
 serviceCategory: ["wellness"]
 featured: true
 featuredHeading: "Wellness and Preventative Care"

@@ -1,7 +1,8 @@
 ---
 name: "Diagnostic Laboratory"
 customName: "Diagnostic Lab"
-pageHeaderImage: "../../assets/services/laboratory-1.jpg"
+pageHeaderImage: "../../assets/photoshoot/care/lab-in-house-analyzers.jpg"
+pageHeaderPosition: "50% 15%"
 serviceCategory: ["diagnostics"]
 featured: false
 showOnSidebarMenu: true

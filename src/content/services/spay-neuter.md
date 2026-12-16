@@ -1,7 +1,8 @@
 ---
 name: "Spay & Neuter Surgery"
 customName: "Spay & Neuter"
-pageHeaderImage: "../../assets/services/spay-neuter-1.jpg"
+pageHeaderImage: "../../assets/photoshoot/hospital/treatment-area-tables.jpg"
+pageHeaderPosition: "50% 50%"
 serviceCategory: ["surgery"]
 featured: false
 showOnSidebarMenu: true

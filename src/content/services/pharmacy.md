@@ -1,7 +1,8 @@
 ---
 name: "Pet Pharmacy"
 customName: "Pet Pharmacy"
-pageHeaderImage: "../../assets/services/pharmacy-1.jpg"
+pageHeaderImage: "../../assets/photoshoot/care/front-desk-phone.jpg"
+pageHeaderPosition: "50% 45%"
 serviceCategory: ["pharmacy"]
 featured: false
 showOnSidebarMenu: true

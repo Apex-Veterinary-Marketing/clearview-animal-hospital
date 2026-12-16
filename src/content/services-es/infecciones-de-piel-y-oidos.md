@@ -1,7 +1,7 @@
 ---
 name: "Infecciones de Piel y Oídos"
 enSlug: "skin-ear-infections"
-pageHeaderImage: "../../assets/services/skin-ear-infections-1.jpg"
+pageHeaderImage: "../../assets/photoshoot/care/white-dog-exam-lift.jpg"
 featuredText: "Encontramos la causa de la comezón, el mal olor y la secreción para que su perro o gato se sienta mejor."
 metaTitle: "Infecciones de Piel y Oídos - Clearview Animal Hospital"
 metaDescription: "Atención de infecciones de piel y oídos en Easley, SC. Clearview Animal Hospital encuentra la causa de la comezón y la secreción para que su mascota mejore."

@@ -1,7 +1,7 @@
 ---
 name: "Dermatología"
 enSlug: "pet-dermatology-easley"
-pageHeaderImage: "../../assets/services/pet-dermatology-easley-1.jpg"
+pageHeaderImage: "../../assets/photoshoot/care/white-dog-exam-owner-chat.jpg"
 metaTitle: "Clearview Animal Hospital - Dermatología"
 metaDescription: "Dermatología experta para mascotas en Easley. Alivio para la comezón, alergias y problemas de piel. Citas el mismo día en Clearview Animal Hospital. Llame hoy."
 contentBlocks:

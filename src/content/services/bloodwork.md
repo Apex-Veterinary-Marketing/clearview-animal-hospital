@@ -1,8 +1,8 @@
 ---
 name: "Bloodwork"
 customName: "Bloodwork"
-pageHeaderImage: "../../assets/services/bloodwork-1.jpg"
-pageHeaderPosition: "50% 45%"
+pageHeaderImage: "../../assets/photoshoot/care/lab-bloodwork-samples.jpg"
+pageHeaderPosition: "50% 15%"
 serviceCategory: ["diagnostics"]
 featured: false
 showOnSidebarMenu: true

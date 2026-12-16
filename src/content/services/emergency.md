@@ -1,8 +1,8 @@
 ---
 name: "Emergency Care"
 customName: "Emergency Care"
-pageHeaderImage: "../../assets/services/emergency-1.jpg"
-pageHeaderPosition: "50% 55%"
+pageHeaderImage: "../../assets/photoshoot/care/urgent-care-cat-treatment.jpg"
+pageHeaderPosition: "50% 15%"
 serviceCategory: ["urgent-emergency","specialty"]
 featured: true
 featuredHeading: "Emergency Care"

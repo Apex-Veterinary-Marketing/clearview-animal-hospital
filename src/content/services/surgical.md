@@ -1,8 +1,8 @@
 ---
 name: "Surgical Procedures"
 customName: "Surgical Procedures"
-pageHeaderImage: "../../assets/services/surgical-1.jpg"
-pageHeaderPosition: "50% 75%"
+pageHeaderImage: "../../assets/photoshoot/hospital/surgery-anesthesia-station.jpg"
+pageHeaderPosition: "50% 40%"
 serviceCategory: ["surgery"]
 featured: true
 featuredHeading: "Surgical Procedures"

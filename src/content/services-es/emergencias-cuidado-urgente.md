@@ -1,7 +1,7 @@
 ---
 name: "Atención de Emergencia"
 enSlug: "emergency"
-pageHeaderImage: "../../assets/services/emergency-1.jpg"
+pageHeaderImage: "../../assets/photoshoot/care/urgent-care-cat-treatment.jpg"
 featuredText: "Citas el mismo día y atención urgente en horario de atención para mascotas que necesitan ayuda ahora."
 metaTitle: "Clearview Animal Hospital - Atención de Emergencia"
 metaDescription: "Atención veterinaria de emergencia en Easley. Citas urgentes el mismo día, equipo con experiencia y opciones de pago flexibles. Llame si necesita ayuda."

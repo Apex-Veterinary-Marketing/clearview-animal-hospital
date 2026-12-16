@@ -1,7 +1,8 @@
 ---
 name: "Microchipping Your Pet"
 customName: "Microchipping Your Pet"
-pageHeaderImage: "../../assets/services/microchip-1.jpg"
+pageHeaderImage: "../../assets/photoshoot/care/cat-exam-microchip-check.jpg"
+pageHeaderPosition: "50% 10%"
 serviceCategory: ["wellness"]
 featured: false
 showOnSidebarMenu: true

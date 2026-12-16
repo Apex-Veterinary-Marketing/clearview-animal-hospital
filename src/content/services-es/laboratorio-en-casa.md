@@ -1,7 +1,7 @@
 ---
 name: "Laboratorio de Diagnóstico"
 enSlug: "laboratory"
-pageHeaderImage: "../../assets/services/laboratory-1.jpg"
+pageHeaderImage: "../../assets/photoshoot/care/lab-in-house-analyzers.jpg"
 featuredText: "Análisis de sangre, de orina, pruebas del gusano del corazón y más, procesados aquí mismo en nuestro hospital."
 metaTitle: "Clearview Animal Hospital - Laboratorio de Diagnóstico"
 metaDescription: "Pruebas de laboratorio de diagnóstico en Easley para mascotas. Resultados rápidos y precisos en el laboratorio interno de Clearview Animal Hospital."
