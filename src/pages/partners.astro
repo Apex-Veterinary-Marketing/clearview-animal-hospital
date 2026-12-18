@@ -1,0 +1,51 @@
+---
+// Partners (About menu) — client request 2026-12-18. Local businesses
+// Clearview works with. The client will send more partners: add one object
+// to `partners` below per partner (name, type, blurb, url); the grid grows on
+// its own and stays centered while there are only a few.
+import BaseLayout from "../layouts/BaseLayout.astro";
+import PageHeaderBanner from "../components/PageHeaderBanner.astro";
+import CtaBand from "../components/CtaBand.astro";
+import bannerImg from "../assets/photoshoot/care/home-about-team-member-with-dog.jpg";
+
+const partners = [
+  {
+    name: "Elegance By Sam",
+    type: "Photography & Makeup",
+    blurb: "Sam is a photographer and makeup artist who captures families, couples, seniors, weddings and life’s big milestones, with a focus on helping every client feel comfortable and truly themselves.",
+    url: "https://elegancebysam.mypixieset.com/",
+  },
+];
+---
+
+<BaseLayout title="Our Partners" breadcrumb="Our Partners" description="Meet the local businesses Clearview Animal Hospital in Easley, SC is proud to partner with.">
+  <PageHeaderBanner heading="Our" accent="Partners" eyebrow="About Clearview" lede="Local businesses we’re proud to work with and recommend to our clients." image={bannerImg} imageAlt="A Clearview Animal Hospital team member with a dog" />
+  <div class="partners">
+    <ul class="partners__grid">
+      {partners.map((p) => (
+        <li class="partners__card">
+          <p class="partners__type">{p.type}</p>
+          <h2 class="partners__name">{p.name}</h2>
+          <p class="partners__blurb">{p.blurb}</p>
+          <a class="btn btn--line partners__link" href={p.url} target="_blank" rel="noopener">
+            Visit website
+            <span class="sr-only">: {p.name} (opens in a new tab)</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+          </a>
+        </li>
+      ))}
+    </ul>
+  </div>
+  <CtaBand heading="Come see us" accent="in person" text="Book online in minutes or give us a call, we’re happy to help." />
+</BaseLayout>
+
+<style>
+  .partners { inline-size: min(var(--container-max), 100% - 2.5rem); margin-inline: auto; margin-block: 4.5rem 5rem; }
+  .partners__grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 24rem)); justify-content: center; gap: var(--space-lg); }
+  .partners__card { display: flex; flex-direction: column; gap: var(--space-sm); padding: 2rem; background: var(--white); border: 1px solid var(--light-grey); border-radius: var(--radius-xl); box-shadow: var(--shadow-card); }
+  .partners__type { margin: 0; font-size: var(--font-size-sm); font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--text-muted); }
+  .partners__name { margin: 0; font-size: var(--font-size-h2); color: var(--main); }
+  .partners__blurb { margin: 0; flex: 1; }
+  .partners__link { align-self: flex-start; margin-block-start: var(--space-sm); }
+  @media (max-width: 640px) { .partners__card { padding: 1.5rem; } }
+</style>
